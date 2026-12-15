@@ -2,6 +2,15 @@
 
 한 소비 분야에서 학습한 시계열 모델을 다른 분야의 수요 예측에 활용할 수 있는지 살펴본 학술대회 연구입니다. 생활급탕(DHW), 전력, 용수 소비량을 다룹니다.
 
+## 관련 논문
+
+Sanghyun Ryu, Yunjae Kim, Jiwon Kim, Jihye Shin, Junseok Lee, and Hyeonjoon Moon.
+**Model for Prediction of Energy Consumption in Residential Buildings Based on Transfer Learning.**
+2023 International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC).
+[IEEE 논문](https://doi.org/10.1109/ITC-CSCC58803.2023.10212830)
+
+이 논문은 주거용 건물의 에너지 소비량을 예측할 때 학습 데이터 부족을 전이학습으로 보완하는 방법을 다룹니다. 저장소에서 관련 실험을 보려면 [생활급탕 사전 학습](notebooks/Source_for_dhw_seq2seq.ipynb)과 [전력 학습 데이터 축소 실험](notebooks/DHW_to_NELEC_sizedown.ipynb)을 참고하세요.
+
 ## 연구 질문
 
 생활급탕 소비량으로 사전 학습한 모델을 전력이나 용수 수요 예측에 활용할 수 있을까요? 예측 대상의 학습 데이터가 적은 경우도 함께 살펴봤습니다.
